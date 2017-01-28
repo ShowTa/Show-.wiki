@@ -1,1 +1,2 @@
+- [db_design](https://github.com/ShowTa/Show-/wiki/db_design)
 - [仕様](https://github.com/ShowTa/Show-/wiki/%E4%BB%95%E6%A7%98)
